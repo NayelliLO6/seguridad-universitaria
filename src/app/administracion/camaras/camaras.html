@@ -1,0 +1,115 @@
+<div class="camara-container">
+
+  <div class="sub-menu">
+    <button class="activo">CÁMARAS</button>
+
+    <button routerLink="/administracion/usuarios">
+     USUARIOS
+    </button>
+
+    <button routerLink="/administracion/configuracion">
+     CONFIGURACIÓN
+    </button>
+  </div>
+
+  <div class="titulo-seccion">
+    <h1>CÁMARAS REGISTRADAS</h1>
+
+    <button class="agregar" (click)="agregarCamara()">
+      + AGREGAR CÁMARA
+    </button>
+  </div>
+
+  <div class="camara-grid">
+
+    <div class="camara-card" *ngFor="let camara of camaras">
+
+      <div class="camara-imagen">
+        {{ camara.nombre }}
+      </div>
+
+      <div class="camara-info">
+        <h2>{{ camara.nombre }}</h2>
+
+        <p>
+          <strong>Ubicación:</strong>
+          {{ camara.ubicacion }}
+        </p>
+
+        <p>
+          <strong>Estado:</strong>
+
+          <span [class.activa]="camara.estado === 'Activa'"
+                [class.inactiva]="camara.estado === 'Inactiva'">
+            {{ camara.estado }}
+          </span>
+        </p>
+      </div>
+
+      <div class="acciones">
+        <button class="editar" (click)="editarCamara(camara)">
+             EDITAR
+        </button>
+
+        <button class="eliminar" (click)="eliminarCamara(camara)">
+            ELIMINAR
+        </button>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="formulario" *ngIf="mostrarFormulario">
+
+    <div class="formulario-contenido">
+
+      <h2>{{ modoEdicion ? 'EDITAR CÁMARA' : 'AGREGAR CÁMARA' }}</h2>
+
+      <label>Nombre</label>
+      <input type="text" [(ngModel)]="camaraSeleccionada.nombre">
+
+      <label>Ubicación</label>
+      <input type="text" [(ngModel)]="camaraSeleccionada.ubicacion">
+
+      <label>Estado</label>
+      <select [(ngModel)]="camaraSeleccionada.estado">
+        <option value="Activa">Activa</option>
+        <option value="Inactiva">Inactiva</option>
+      </select>
+
+      <label>Tipo de detección</label>
+
+      <div class="detecciones">
+        <label>
+          <input type="checkbox" [(ngModel)]="camaraSeleccionada.personas">
+          Personas
+        </label>
+
+        <label>
+          <input type="checkbox" [(ngModel)]="camaraSeleccionada.vehiculos">
+          Vehículos
+        </label>
+
+        <label>
+          <input type="checkbox" [(ngModel)]="camaraSeleccionada.motocicletas">
+          Motocicletas
+        </label>
+      </div>
+
+      <div class="botones-formulario">
+
+        <button class="cancelar" (click)="cancelar()">
+          CANCELAR
+        </button>
+
+        <button class="guardar" (click)="guardarCambios()">
+          GUARDAR CAMBIOS
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>

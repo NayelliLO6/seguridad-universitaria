@@ -1,0 +1,154 @@
+<div class="usuarios-container">
+
+  <div class="sub-menu">
+    <button routerLink="/administracion/camaras">CÁMARAS</button>
+    <button class="activo">USUARIOS</button>
+    <button routerLink="/administracion/configuracion"> CONFIGURACIÓN</button>
+  </div>
+
+  <div class="titulo-seccion">
+    <div>
+      <h1>USUARIOS REGISTRADOS</h1>
+      <p>Gestión de usuarios y permisos del sistema</p>
+    </div>
+
+    <button class="agregar" (click)="agregarUsuario()">
+      + AGREGAR USUARIO
+    </button>
+  </div>
+
+  <div class="tabla-container">
+
+    <table>
+
+      <thead>
+        <tr>
+          <th>NOMBRE</th>
+          <th>USUARIO</th>
+          <th>ROL</th>
+          <th>ESTADO</th>
+          <th>ACCIONES</th>
+        </tr>
+      </thead>
+
+      <tbody>
+
+        <tr *ngFor="let usuario of usuarios">
+
+          <td>{{ usuario.nombre }}</td>
+
+          <td>{{ usuario.usuario }}</td>
+
+          <td>{{ usuario.rol }}</td>
+
+          <td>
+            <span
+              [class.activo-estado]="usuario.estado === 'Activo'"
+              [class.inactivo-estado]="usuario.estado === 'Inactivo'">
+              {{ usuario.estado }}
+            </span>
+          </td>
+
+          <td class="acciones">
+
+            <button
+              class="editar"
+              (click)="editarUsuario(usuario)">
+              EDITAR
+            </button>
+
+            <button
+              class="eliminar"
+              (click)="eliminarUsuario(usuario)">
+              ELIMINAR
+            </button>
+
+          </td>
+
+        </tr>
+
+      </tbody>
+
+    </table>
+
+  </div>
+
+  <div class="formulario" *ngIf="mostrarFormulario">
+
+    <div class="formulario-contenido">
+
+      <h2>
+        {{ modoEdicion ? 'EDITAR USUARIO' : 'AGREGAR USUARIO' }}
+      </h2>
+
+      <label>Nombre</label>
+
+      <input
+        type="text"
+        [(ngModel)]="usuarioSeleccionado.nombre">
+
+      <label>Usuario</label>
+
+      <input
+        type="text"
+        [(ngModel)]="usuarioSeleccionado.usuario">
+
+      <label>Contraseña</label>
+
+      <input
+        type="password"
+        [(ngModel)]="usuarioSeleccionado.contrasena">
+
+      <label>Rol</label>
+
+      <select [(ngModel)]="usuarioSeleccionado.rol">
+
+        <option value="Administrador">
+          Administrador
+        </option>
+
+        <option value="Operador">
+          Operador
+        </option>
+
+        <option value="Visualizador">
+          Visualizador
+        </option>
+
+      </select>
+
+      <label>Estado</label>
+
+      <select [(ngModel)]="usuarioSeleccionado.estado">
+
+        <option value="Activo">
+          Activo
+        </option>
+
+        <option value="Inactivo">
+          Inactivo
+        </option>
+
+      </select>
+
+      <div class="botones-formulario">
+
+        <button
+          class="cancelar"
+          (click)="cancelar()">
+          CANCELAR
+        </button>
+
+        <button
+          class="guardar"
+          (click)="guardarCambios()">
+          GUARDAR CAMBIOS
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>

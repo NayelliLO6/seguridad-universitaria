@@ -1,0 +1,102 @@
+<div class="historial">
+
+  <div class="titulo">
+    <h1>HISTORIAL</h1>
+  </div>
+
+  <div class="filtros">
+
+    <div class="campo">
+      <label for="fecha">Fecha</label>
+      <input type="date" id="fecha">
+    </div>
+
+    <div class="campo">
+      <label for="tipo">Tipo de evento</label>
+
+      <select id="tipo">
+        <option value="todos">Todos</option>
+        <option value="persona">Detección de persona</option>
+        <option value="movimiento">Movimiento</option>
+        <option value="camara">Cámara desconectada</option>
+      </select>
+    </div>
+
+    <button>BUSCAR</button>
+
+  </div>
+
+
+  <div class="tabla-container">
+
+    <table>
+
+      <thead>
+        <tr>
+          <th>Fecha</th>
+          <th>Hora</th>
+          <th>Cámara</th>
+          <th>Evento</th>
+          <th>Estado</th>
+        </tr>
+      </thead>
+
+      <tbody>
+
+        <tr>
+          <td>22/11/2026</td>
+          <td>10:32</td>
+          <td>Cámara_3</td>
+          <td>Detección de persona</td>
+          <td>
+            <span class="atendida">Atendida</span>
+          </td>
+        </tr>
+
+        <tr>
+          <td>22/11/2026</td>
+          <td>10:18</td>
+          <td>Cámara_5</td>
+          <td>Movimiento detectado</td>
+          <td>
+            <span class="pendiente">Pendiente</span>
+          </td>
+        </tr>
+
+        <tr>
+          <td>22/11/2026</td>
+          <td>09:45</td>
+          <td>Cámara_2</td>
+          <td>Detección de persona</td>
+          <td>
+            <span class="atendida">Atendida</span>
+          </td>
+        </tr>
+
+        <tr>
+          <td>22/11/2026</td>
+          <td>08:27</td>
+          <td>Cámara_5</td>
+          <td>Cámara desconectada</td>
+          <td>
+            <span class="pendiente">Pendiente</span>
+          </td>
+        </tr>
+
+        <tr>
+          <td>21/11/2026</td>
+          <td>18:52</td>
+          <td>Cámara_1</td>
+          <td>Detección de persona</td>
+          <td>
+            <span class="atendida">Atendida</span>
+          </td>
+        </tr>
+
+      </tbody>
+
+    </table>
+
+  </div>
+
+</div>

@@ -1,0 +1,84 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.app-container {
+  min-height: 100vh;
+  background: #f2f2f2;
+}
+
+/* ENCABEZADO */
+
+.header {
+  height: 70px;
+  background: #11156f;
+  color: white;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 30px;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.usuario {
+  font-size: 15px;
+}
+
+/* CUERPO */
+
+.contenido {
+  display: flex;
+  min-height: calc(100vh - 70px);
+}
+
+/* MENÚ */
+
+.menu {
+  width: 220px;
+  background: #151a82;
+
+  display: flex;
+  flex-direction: column;
+
+  padding: 30px 15px;
+  gap: 15px;
+}
+
+.menu a {
+  background: #2834a8;
+  border: none;
+  color: white;
+
+  padding: 15px;
+  text-align: left;
+
+  border-radius: 6px;
+
+  font-size: 14px;
+
+  text-decoration: none;
+
+  cursor: pointer;
+}
+
+.menu a:hover {
+  background: #3f4dcc;
+}
+
+/* CONTENIDO */
+
+.principal {
+  flex: 1;
+  padding: 35px;
+}

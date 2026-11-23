@@ -1,0 +1,106 @@
+<div class="configuracion-container">
+
+  <div class="sub-menu">
+    <button routerLink="/administracion/camaras">
+      CÁMARAS
+    </button>
+
+    <button routerLink="/administracion/usuarios">
+      USUARIOS
+    </button>
+
+    <button class="activo">
+      CONFIGURACIÓN
+    </button>
+  </div>
+
+  <div class="titulo-seccion">
+    <h1>CONFIGURACIÓN DEL SISTEMA</h1>
+    <p>Configura los parámetros de funcionamiento del sistema de seguridad</p>
+  </div>
+
+  <div class="configuracion-lista">
+
+    <div class="configuracion-opcion">
+      <div>
+        <h2>Alertas</h2>
+        <p>Activar o desactivar las alertas del sistema</p>
+      </div>
+
+      <label class="interruptor">
+        <input
+          type="checkbox"
+          [(ngModel)]="configuracion.alertas">
+        <span class="deslizador"></span>
+      </label>
+    </div>
+
+
+    <div class="configuracion-opcion">
+      <div>
+        <h2>Detección humana</h2>
+        <p>Detectar personas mediante las cámaras</p>
+      </div>
+
+      <label class="interruptor">
+        <input
+          type="checkbox"
+          [(ngModel)]="configuracion.deteccionHumana">
+        <span class="deslizador"></span>
+      </label>
+    </div>
+
+
+    <div class="configuracion-opcion">
+      <div>
+        <h2>Detección vehicular</h2>
+        <p>Detectar vehículos mediante las cámaras</p>
+      </div>
+
+      <label class="interruptor">
+        <input
+          type="checkbox"
+          [(ngModel)]="configuracion.deteccionVehicular">
+        <span class="deslizador"></span>
+      </label>
+    </div>
+
+
+    <div class="configuracion-opcion">
+      <div>
+        <h2>Detección de motocicletas</h2>
+        <p>Detectar motocicletas mediante las cámaras</p>
+      </div>
+
+      <label class="interruptor">
+        <input
+          type="checkbox"
+          [(ngModel)]="configuracion.deteccionMotocicletas">
+        <span class="deslizador"></span>
+      </label>
+    </div>
+
+
+    <div class="configuracion-opcion">
+      <div>
+        <h2>Sonido de alerta</h2>
+        <p>Reproducir un sonido cuando se genere una alerta</p>
+      </div>
+
+      <label class="interruptor">
+        <input
+          type="checkbox"
+          [(ngModel)]="configuracion.sonidoAlerta">
+        <span class="deslizador"></span>
+      </label>
+    </div>
+
+  </div>
+
+  <div class="guardar-container">
+    <button class="guardar" (click)="guardarConfiguracion()">
+      GUARDAR CONFIGURACIÓN
+    </button>
+  </div>
+
+</div>

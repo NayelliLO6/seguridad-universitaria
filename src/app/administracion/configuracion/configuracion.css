@@ -1,0 +1,146 @@
+.configuracion-container {
+  padding: 30px;
+}
+
+.sub-menu {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.sub-menu button {
+  padding: 12px 25px;
+  border: none;
+  background: #e5e7eb;
+  color: #333;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.sub-menu .activo {
+  background: #7b1e2b;
+  color: white;
+}
+
+.titulo-seccion {
+  margin-bottom: 30px;
+}
+
+.titulo-seccion h1 {
+  margin: 0;
+  font-size: 24px;
+  color: #333;
+}
+
+.titulo-seccion p {
+  color: #666;
+  margin-top: 8px;
+}
+
+.configuracion-lista {
+  max-width: 900px;
+}
+
+.configuracion-opcion {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 20px 25px;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.06);
+}
+
+.configuracion-opcion h2 {
+  margin: 0 0 6px;
+  font-size: 18px;
+  color: #333;
+}
+
+.configuracion-opcion p {
+  margin: 0;
+  color: #666;
+}
+
+.interruptor {
+  position: relative;
+  display: inline-block;
+  width: 52px;
+  height: 28px;
+}
+
+.interruptor input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.deslizador {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #9ca3af;
+  border-radius: 30px;
+  transition: 0.3s;
+}
+
+.deslizador::before {
+  content: "";
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  left: 3px;
+  top: 3px;
+  background: white;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+.interruptor input:checked + .deslizador {
+  background: #7b1e2b;
+}
+
+.interruptor input:checked + .deslizador::before {
+  transform: translateX(24px);
+}
+
+.guardar-container {
+  max-width: 900px;
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 25px;
+}
+
+.guardar {
+  background: #7b1e2b;
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.guardar:hover {
+  background: #601722;
+}
+
+@media (max-width: 600px) {
+  .configuracion-opcion {
+    gap: 15px;
+  }
+
+  .configuracion-opcion p {
+    font-size: 14px;
+  }
+
+  .sub-menu {
+    flex-wrap: wrap;
+  }
+}

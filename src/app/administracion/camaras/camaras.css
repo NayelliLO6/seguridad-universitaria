@@ -1,0 +1,242 @@
+.camara-container {
+  padding: 30px;
+}
+
+.sub-menu {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.sub-menu button {
+  padding: 12px 25px;
+  border: none;
+  background: #e5e7eb;
+  color: #333;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.sub-menu .activo {
+  background: #7b1e2b;
+  color: white;
+}
+
+.titulo-seccion {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.titulo-seccion h1 {
+  margin: 0;
+  font-size: 24px;
+  color: #333;
+}
+
+.agregar {
+  background: #7b1e2b;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.agregar:hover {
+  background: #601722;
+}
+
+.camara-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.camara-card {
+  background: white;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 15px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.camara-imagen {
+  height: 150px;
+  background: #d1d5db;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #555;
+  font-weight: bold;
+  border-radius: 5px;
+  margin-bottom: 15px;
+}
+
+.camara-info h2 {
+  margin: 0 0 12px;
+  font-size: 18px;
+}
+
+.camara-info p {
+  margin: 7px 0;
+  color: #555;
+}
+
+.activa {
+  color: #15803d;
+  font-weight: bold;
+}
+
+.inactiva {
+  color: #dc2626;
+  font-weight: bold;
+}
+
+.editar {
+  width: 100%;
+  margin-top: 15px;
+  padding: 10px;
+  background: #374151;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.editar:hover {
+  background: #1f2937;
+}
+
+@media (max-width: 900px) {
+  .camara-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .camara-grid {
+    grid-template-columns: 1fr;
+  }
+ .titulo-seccion {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+}
+
+.formulario {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.formulario-contenido {
+  width: 450px;
+  max-width: 90%;
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.25);
+}
+
+.formulario-contenido h2 {
+  margin-top: 0;
+  margin-bottom: 25px;
+}
+
+.formulario-contenido label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+.formulario-contenido input[type="text"],
+.formulario-contenido select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.detecciones {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.detecciones label {
+  margin: 0;
+  font-weight: normal;
+}
+
+.detecciones input {
+  margin-right: 8px;
+}
+
+.botones-formulario {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 30px;
+}
+
+.cancelar,
+.guardar {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.cancelar {
+  background: #9ca3af;
+  color: white;
+}
+
+.guardar {
+  background: #7b1e2b;
+  color: white;
+}
+
+
+.acciones {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.acciones button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.acciones .editar {
+  margin-top: 0;
+}
+
+.eliminar {
+  background: #dc2626;
+  color: white;
+}
+
+.eliminar:hover {
+  background: #b91c1c;
+}

@@ -1,0 +1,45 @@
+<div class="app-container">
+
+  <!-- ENCABEZADO -->
+  <header class="header">
+    <div class="logo">
+      SEGURIDAD UNIVERSITARIA
+    </div>
+
+    <div class="usuario">
+      👤 USUARIO
+    </div>
+  </header>
+
+  <!-- CUERPO -->
+  <div class="contenido">
+
+    <!-- MENÚ LATERAL -->
+    <nav class="menu">
+
+      <a routerLink="/monitoreo">
+        📹 MONITOREO
+      </a>
+
+      <a routerLink="/alertas">
+        🚨 ALERTAS
+      </a>
+
+      <a routerLink="/historial">
+        📋 HISTORIAL
+      </a>
+
+      <a routerLink="/administracion">
+        ⚙️ ADMINISTRACIÓN
+      </a>
+
+    </nav>
+
+    <!-- AQUÍ APARECERÁ CADA PANTALLA -->
+    <main class="principal">
+      <router-outlet></router-outlet>
+    </main>
+
+  </div>
+
+</div>

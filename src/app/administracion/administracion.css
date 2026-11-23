@@ -1,0 +1,86 @@
+.administracion {
+  width: 100%;
+}
+
+.titulo {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.titulo h1 {
+  color: #11156f;
+  font-size: 28px;
+  margin: 0 0 10px;
+}
+
+.titulo p {
+  color: #666;
+  margin: 0;
+}
+
+.opciones {
+  max-width: 900px;
+  margin: auto;
+
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 25px;
+}
+
+.opcion {
+  background: white;
+
+  border: none;
+
+  border-radius: 10px;
+
+  min-height: 180px;
+
+  padding: 25px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+
+  text-align: center;
+
+  cursor: pointer;
+
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.opcion:hover {
+  transform: translateY(-5px);
+
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2);
+}
+
+.icono {
+  font-size: 42px;
+
+  margin-bottom: 10px;
+}
+
+.opcion h2 {
+  color: #11156f;
+
+  font-size: 18px;
+
+  margin: 5px 0;
+}
+
+.opcion p {
+  color: #666;
+
+  font-size: 13px;
+
+  margin: 5px 0;
+}
